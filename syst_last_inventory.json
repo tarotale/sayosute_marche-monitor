@@ -18902,5 +18902,13 @@
     "limit": 10,
     "start": "2026-12-01 19:00",
     "creator_id": "syst_aimiya"
+  },
+  "syst_momonoi_187408": {
+    "name": "桃ノ井理子",
+    "title": "12月カレンダーマルシェ🗓️",
+    "stock": 0,
+    "limit": 0,
+    "start": "2026-12-03 19:44",
+    "creator_id": "syst_momonoi"
   }
 }
