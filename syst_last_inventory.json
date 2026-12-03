@@ -18950,5 +18950,21 @@
     "limit": 0,
     "start": "2026-12-03 17:41",
     "creator_id": "syst_shirotanim"
+  },
+  "syst_negishikan_187559": {
+    "name": "根岸かのん",
+    "title": "12月カレンダーマルシェ🗓",
+    "stock": 1,
+    "limit": 1,
+    "start": "2026-12-04 01:31",
+    "creator_id": "syst_negishikan"
+  },
+  "syst_negishikan_187560": {
+    "name": "根岸かのん",
+    "title": "12月カレンダーマルシェ🗓",
+    "stock": 0,
+    "limit": 0,
+    "start": "2026-12-04 01:44",
+    "creator_id": "syst_negishikan"
   }
 }
