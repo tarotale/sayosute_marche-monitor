@@ -18914,7 +18914,7 @@
   "syst_monamiakar_187474": {
     "name": "萌波あかり",
     "title": "12月カレンダーマルシェ🗓",
-    "stock": 0,
+    "stock": -2,
     "limit": 0,
     "start": "2026-12-03 14:31",
     "creator_id": "syst_monamiakar"
@@ -18934,5 +18934,13 @@
     "limit": 0,
     "start": "2026-12-03 16:27",
     "creator_id": "syst_negishikan"
+  },
+  "syst_aimiya_187497": {
+    "name": "愛宮歌梨",
+    "title": "12/3 交換日記マルシェ💌",
+    "stock": 5,
+    "limit": 5,
+    "start": "2026-12-03 17:14",
+    "creator_id": "syst_aimiya"
   }
 }
