@@ -18889,7 +18889,7 @@
   },
   "syst_aimiya_187228": {
     "name": "愛宮歌梨",
-    "title": "12月カレンダーマルシェ🗓",
+    "title": "12月お楽しみマルシェ (カレンダー)🗓",
     "stock": -2,
     "limit": 0,
     "start": "2026-12-01 15:24",
@@ -18905,24 +18905,24 @@
   },
   "syst_momonoi_187408": {
     "name": "桃ノ井理子",
-    "title": "12月カレンダーマルシェ🗓️",
-    "stock": 0,
+    "title": "12月お楽しみマルシェ (カレンダー)🗓",
+    "stock": -3,
     "limit": 0,
     "start": "2026-12-03 14:30",
     "creator_id": "syst_momonoi"
   },
   "syst_monamiakar_187474": {
     "name": "萌波あかり",
-    "title": "12月カレンダーマルシェ🗓",
-    "stock": -5,
+    "title": "12月お楽しみマルシェ (カレンダー)🗓",
+    "stock": -6,
     "limit": 0,
     "start": "2026-12-03 14:31",
     "creator_id": "syst_monamiakar"
   },
   "syst_hinagaharu_187476": {
     "name": "日永陽咲",
-    "title": "12月カレンダーマルシェ🗓",
-    "stock": -4,
+    "title": "12月お楽しみマルシェ (カレンダー)🗓",
+    "stock": -5,
     "limit": 0,
     "start": "2026-12-03 14:30",
     "creator_id": "syst_hinagaharu"
@@ -18945,8 +18945,8 @@
   },
   "syst_shirotanim_187505": {
     "name": "城谷美温",
-    "title": "12月カレンダーマルシェ🗓",
-    "stock": 0,
+    "title": "12月お楽しみマルシェ (カレンダー)🗓",
+    "stock": -1,
     "limit": 0,
     "start": "2026-12-03 17:41",
     "creator_id": "syst_shirotanim"
@@ -18961,7 +18961,7 @@
   },
   "syst_negishikan_187560": {
     "name": "根岸かのん",
-    "title": "12月カレンダーマルシェ🗓",
+    "title": "12月お楽しみマルシェ (カレンダー)🗓",
     "stock": 0,
     "limit": 0,
     "start": "2026-12-04 01:44",
