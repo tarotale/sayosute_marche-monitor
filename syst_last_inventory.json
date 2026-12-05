@@ -18962,7 +18962,7 @@
   "syst_negishikan_187560": {
     "name": "根岸かのん",
     "title": "12月お楽しみマルシェ (カレンダー)🗓",
-    "stock": 0,
+    "stock": -1,
     "limit": 0,
     "start": "2026-12-04 01:44",
     "creator_id": "syst_negishikan"
@@ -19014,5 +19014,21 @@
     "limit": 5,
     "start": "2026-12-06 15:00",
     "creator_id": "syst_aimiya"
+  },
+  "syst_aimiya_187660": {
+    "name": "愛宮歌梨",
+    "title": "鹿児島動画マルシェ🐟",
+    "stock": 6,
+    "limit": 6,
+    "start": "2026-12-06 08:00",
+    "creator_id": "syst_aimiya"
+  },
+  "syst_negishikan_187664": {
+    "name": "根岸かのん",
+    "title": "動画マルシェ",
+    "stock": 5,
+    "limit": 5,
+    "start": "2026-12-06 00:42",
+    "creator_id": "syst_negishikan"
   }
 }
