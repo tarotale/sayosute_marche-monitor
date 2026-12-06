@@ -19018,7 +19018,7 @@
   "syst_aimiya_187660": {
     "name": "愛宮歌梨",
     "title": "鹿児島動画マルシェ🐟",
-    "stock": 2,
+    "stock": 0,
     "limit": 6,
     "start": "2026-12-06 08:00",
     "creator_id": "syst_aimiya"
@@ -19037,6 +19037,14 @@
     "stock": 0,
     "limit": 5,
     "start": "2026-12-06 13:45",
+    "creator_id": "syst_negishikan"
+  },
+  "syst_negishikan_187694": {
+    "name": "根岸かのん",
+    "title": "動画マルシェ",
+    "stock": 2,
+    "limit": 3,
+    "start": "2026-12-06 16:51",
     "creator_id": "syst_negishikan"
   }
 }
