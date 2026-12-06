@@ -19042,9 +19042,17 @@
   "syst_negishikan_187694": {
     "name": "根岸かのん",
     "title": "動画マルシェ",
-    "stock": 1,
+    "stock": 0,
     "limit": 3,
     "start": "2026-12-06 16:51",
+    "creator_id": "syst_negishikan"
+  },
+  "syst_negishikan_187703": {
+    "name": "根岸かのん",
+    "title": "動画マルシェ",
+    "stock": 3,
+    "limit": 3,
+    "start": "2026-12-06 18:09",
     "creator_id": "syst_negishikan"
   }
 }
